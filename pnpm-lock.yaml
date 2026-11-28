@@ -23,7 +23,7 @@ importers:
         version: 1.1.1
       robots-parser:
         specifier: ^3.0.1
-        version: 3.0.1
+        version: 3.1.1
     devDependencies:
       '@resvg/resvg-js':
         specifier: ^2.6.2
@@ -890,8 +890,8 @@ packages:
     resolution: {integrity: sha512-qYg9KP24dD5qka9J47d0aVky0N+b4fTU89LN9iDnjB5waksiC49rvMB0PrUJQGoTmH50XPiqOvAjDfaijGxYZw==}
     engines: {node: '>=8'}
 
-  robots-parser@3.0.1:
-    resolution: {integrity: sha512-s+pyvQeIKIZ0dx5iJiQk1tPLJAWln39+MI5jtM8wnyws+G5azk+dMnMX0qfbqNetKKNgcWWOdi0sfm+FbQbgdQ==}
+  robots-parser@3.1.1:
+    resolution: {integrity: sha512-ltsI9/0CiaaZpnJeLT4vwK86cW1AfSXoBgnQHIaCtBrg4K8UckV7HakNzWfG8UvT2hqwrLZ1YWilWMEiynBg6g==}
     engines: {node: '>=10.0.0'}
 
   rolldown@1.2.15:
@@ -1670,7 +1670,7 @@ snapshots:
 
   resolve-from@5.0.0: {}
 
-  robots-parser@3.0.1: {}
+  robots-parser@3.1.1: {}
 
   rolldown@1.2.15:
     dependencies:
